@@ -1,0 +1,6 @@
+gtts
+pydub
+funasr
+-U openai-whisper
+
+
